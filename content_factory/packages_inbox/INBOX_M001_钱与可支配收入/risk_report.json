@@ -1,0 +1,120 @@
+{
+  "topic": {
+    "id": "INBOX_M001",
+    "pillar": "钱与可支配收入",
+    "scene": "我想买一件两百多的衣服，付款前脑子里先想的是怎么解释",
+    "trigger": "花自己的钱也像在报销",
+    "structure": "家庭收入被算作整体资源，但女性的小额消费常被审查，照护劳动又不被计价",
+    "reader_shift": "把羞耻从个人消费欲望挪回资源分配结构",
+    "emotion": "委屈",
+    "eigs": 2,
+    "module": "认知拆解",
+    "boundary": "不鼓励隐瞒财务、转移资产或冲突升级；素材来源：form；已做基础脱敏。"
+  },
+  "overall_status": "needs_review",
+  "generated_at": "2026-05-08 15:31:07",
+  "platforms": {
+    "wechat": {
+      "platform": "wechat",
+      "status": "ready",
+      "eigs": 2,
+      "hits": {
+        "hard_ban": [],
+        "action_ban": [],
+        "absolute_ban": []
+      },
+      "notes": [],
+      "publish_mode": "official_draft_api_available"
+    },
+    "douyin": {
+      "platform": "douyin",
+      "status": "ready",
+      "eigs": 2,
+      "hits": {
+        "hard_ban": [],
+        "action_ban": [],
+        "absolute_ban": []
+      },
+      "notes": [],
+      "publish_mode": "official_video_api_available_after_scope_approval"
+    },
+    "xiaohongshu": {
+      "platform": "xiaohongshu",
+      "status": "needs_review",
+      "eigs": 2,
+      "hits": {
+        "hard_ban": [],
+        "action_ban": [],
+        "absolute_ban": []
+      },
+      "notes": [
+        "未确认公开通用笔记发布 API；默认只生成待发布包，避免用非官方自动化触发风控。"
+      ],
+      "publish_mode": "manual_publish_package_only"
+    },
+    "zhihu": {
+      "platform": "zhihu",
+      "status": "needs_review",
+      "eigs": 2,
+      "hits": {
+        "hard_ban": [],
+        "action_ban": [],
+        "absolute_ban": []
+      },
+      "notes": [
+        "知乎协议限制未经许可的自动化工具；默认只生成待发布包，避免自动登录或模拟发布。"
+      ],
+      "publish_mode": "manual_publish_package_only"
+    }
+  },
+  "voice": {
+    "wechat.md": {
+      "status": "ready",
+      "first_person_count": 51,
+      "third_person_hits": [],
+      "ai_taste_hits": [],
+      "rant_slang_hits": [
+        "NPD",
+        "甩大锅",
+        "怨妇圣体"
+      ],
+      "notes": []
+    },
+    "douyin.md": {
+      "status": "ready",
+      "first_person_count": 22,
+      "third_person_hits": [],
+      "ai_taste_hits": [],
+      "rant_slang_hits": [
+        "甩大锅",
+        "怨妇圣体"
+      ],
+      "notes": []
+    },
+    "xiaohongshu.md": {
+      "status": "ready",
+      "first_person_count": 22,
+      "third_person_hits": [],
+      "ai_taste_hits": [],
+      "rant_slang_hits": [
+        "甩大锅",
+        "背锅",
+        "怨妇圣体",
+        "真服了"
+      ],
+      "notes": []
+    },
+    "zhihu.md": {
+      "status": "ready",
+      "first_person_count": 20,
+      "third_person_hits": [],
+      "ai_taste_hits": [],
+      "rant_slang_hits": [
+        "甩大锅",
+        "怨妇圣体"
+      ],
+      "notes": []
+    }
+  },
+  "generator": "template"
+}

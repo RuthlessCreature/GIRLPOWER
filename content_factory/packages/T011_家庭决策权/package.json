@@ -1,0 +1,25 @@
+{
+  "topic_id": "T011",
+  "title": "大件支出已经被决定，我真有点绷不住",
+  "pillar": "家庭决策权",
+  "module": "认知拆解",
+  "eigs": 3,
+  "overall_status": "needs_review",
+  "generator": "template",
+  "platform_modes": {
+    "wechat": "official_draft_api_available",
+    "douyin": "official_video_api_available_after_scope_approval",
+    "xiaohongshu": "manual_publish_package_only",
+    "zhihu": "manual_publish_package_only"
+  },
+  "files": [
+    "cover_prompt.txt",
+    "douyin.md",
+    "mother.md",
+    "wechat.md",
+    "xiaohongshu.md",
+    "zhihu.md",
+    "risk_report.json",
+    "package.json"
+  ]
+}

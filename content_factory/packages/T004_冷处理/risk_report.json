@@ -1,0 +1,121 @@
+{
+  "topic": {
+    "id": "T004",
+    "pillar": "冷处理",
+    "scene": "吵完之后对方像没事一样刷手机，她却整晚睡不着",
+    "trigger": "沉默被包装成冷静，难受的人反而像输家",
+    "structure": "修复责任常落在更在意关系的人身上",
+    "reader_shift": "理解冷处理的成本不是情绪化，而是关系修复缺席",
+    "emotion": "心冷",
+    "eigs": 3,
+    "module": "情绪共鸣",
+    "boundary": "不指令分手离婚、不鼓励报复"
+  },
+  "overall_status": "needs_review",
+  "generated_at": "2026-05-08 15:31:07",
+  "platforms": {
+    "wechat": {
+      "platform": "wechat",
+      "status": "ready",
+      "eigs": 3,
+      "hits": {
+        "hard_ban": [],
+        "action_ban": [],
+        "absolute_ban": []
+      },
+      "notes": [],
+      "publish_mode": "official_draft_api_available"
+    },
+    "douyin": {
+      "platform": "douyin",
+      "status": "ready",
+      "eigs": 3,
+      "hits": {
+        "hard_ban": [],
+        "action_ban": [],
+        "absolute_ban": []
+      },
+      "notes": [],
+      "publish_mode": "official_video_api_available_after_scope_approval"
+    },
+    "xiaohongshu": {
+      "platform": "xiaohongshu",
+      "status": "needs_review",
+      "eigs": 3,
+      "hits": {
+        "hard_ban": [],
+        "action_ban": [],
+        "absolute_ban": []
+      },
+      "notes": [
+        "未确认公开通用笔记发布 API；默认只生成待发布包，避免用非官方自动化触发风控。"
+      ],
+      "publish_mode": "manual_publish_package_only"
+    },
+    "zhihu": {
+      "platform": "zhihu",
+      "status": "needs_review",
+      "eigs": 3,
+      "hits": {
+        "hard_ban": [],
+        "action_ban": [],
+        "absolute_ban": []
+      },
+      "notes": [
+        "知乎协议限制未经许可的自动化工具；默认只生成待发布包，避免自动登录或模拟发布。"
+      ],
+      "publish_mode": "manual_publish_package_only"
+    }
+  },
+  "voice": {
+    "wechat.md": {
+      "status": "ready",
+      "first_person_count": 51,
+      "third_person_hits": [],
+      "ai_taste_hits": [],
+      "rant_slang_hits": [
+        "NPD",
+        "甩锅",
+        "怨妇圣体"
+      ],
+      "notes": []
+    },
+    "douyin.md": {
+      "status": "ready",
+      "first_person_count": 24,
+      "third_person_hits": [],
+      "ai_taste_hits": [],
+      "rant_slang_hits": [
+        "NPD",
+        "甩锅",
+        "怨妇圣体"
+      ],
+      "notes": []
+    },
+    "xiaohongshu.md": {
+      "status": "ready",
+      "first_person_count": 24,
+      "third_person_hits": [],
+      "ai_taste_hits": [],
+      "rant_slang_hits": [
+        "NPD",
+        "甩锅",
+        "背锅",
+        "怨妇圣体",
+        "真服了"
+      ],
+      "notes": []
+    },
+    "zhihu.md": {
+      "status": "ready",
+      "first_person_count": 23,
+      "third_person_hits": [],
+      "ai_taste_hits": [],
+      "rant_slang_hits": [
+        "NPD"
+      ],
+      "notes": []
+    }
+  },
+  "generator": "template"
+}

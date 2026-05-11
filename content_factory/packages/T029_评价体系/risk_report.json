@@ -1,0 +1,117 @@
+{
+  "topic": {
+    "id": "T029",
+    "pillar": "评价体系",
+    "scene": "别人一句不像个好妻子，让她难受很久",
+    "trigger": "一个角色评价压过了她整个人",
+    "structure": "单一家庭角色吞掉女性多元价值",
+    "reader_shift": "把评价从身份审判还原为规则话语",
+    "emotion": "羞耻",
+    "eigs": 3,
+    "module": "认知拆解",
+    "boundary": "不做反向羞辱"
+  },
+  "overall_status": "needs_review",
+  "generated_at": "2026-05-08 15:31:07",
+  "platforms": {
+    "wechat": {
+      "platform": "wechat",
+      "status": "ready",
+      "eigs": 3,
+      "hits": {
+        "hard_ban": [],
+        "action_ban": [],
+        "absolute_ban": []
+      },
+      "notes": [],
+      "publish_mode": "official_draft_api_available"
+    },
+    "douyin": {
+      "platform": "douyin",
+      "status": "ready",
+      "eigs": 3,
+      "hits": {
+        "hard_ban": [],
+        "action_ban": [],
+        "absolute_ban": []
+      },
+      "notes": [],
+      "publish_mode": "official_video_api_available_after_scope_approval"
+    },
+    "xiaohongshu": {
+      "platform": "xiaohongshu",
+      "status": "needs_review",
+      "eigs": 3,
+      "hits": {
+        "hard_ban": [],
+        "action_ban": [],
+        "absolute_ban": []
+      },
+      "notes": [
+        "未确认公开通用笔记发布 API；默认只生成待发布包，避免用非官方自动化触发风控。"
+      ],
+      "publish_mode": "manual_publish_package_only"
+    },
+    "zhihu": {
+      "platform": "zhihu",
+      "status": "needs_review",
+      "eigs": 3,
+      "hits": {
+        "hard_ban": [],
+        "action_ban": [],
+        "absolute_ban": []
+      },
+      "notes": [
+        "知乎协议限制未经许可的自动化工具；默认只生成待发布包，避免自动登录或模拟发布。"
+      ],
+      "publish_mode": "manual_publish_package_only"
+    }
+  },
+  "voice": {
+    "wechat.md": {
+      "status": "ready",
+      "first_person_count": 52,
+      "third_person_hits": [],
+      "ai_taste_hits": [],
+      "rant_slang_hits": [
+        "NPD",
+        "怨妇圣体"
+      ],
+      "notes": []
+    },
+    "douyin.md": {
+      "status": "ready",
+      "first_person_count": 24,
+      "third_person_hits": [],
+      "ai_taste_hits": [],
+      "rant_slang_hits": [
+        "NPD",
+        "怨妇圣体"
+      ],
+      "notes": []
+    },
+    "xiaohongshu.md": {
+      "status": "ready",
+      "first_person_count": 24,
+      "third_person_hits": [],
+      "ai_taste_hits": [],
+      "rant_slang_hits": [
+        "NPD",
+        "背锅",
+        "真服了"
+      ],
+      "notes": []
+    },
+    "zhihu.md": {
+      "status": "ready",
+      "first_person_count": 23,
+      "third_person_hits": [],
+      "ai_taste_hits": [],
+      "rant_slang_hits": [
+        "NPD"
+      ],
+      "notes": []
+    }
+  },
+  "generator": "template"
+}

@@ -1,0 +1,116 @@
+{
+  "topic": {
+    "id": "T010",
+    "pillar": "身体与羞耻",
+    "scene": "她照镜子时突然不认识现在的身体",
+    "trigger": "身体变化被评价体系偷走了安全感",
+    "structure": "母职、年龄和外貌评价叠加压缩女性自我价值",
+    "reader_shift": "把身体羞耻从个人失败转成社会评价机制",
+    "emotion": "羞耻",
+    "eigs": 2,
+    "module": "认知拆解",
+    "boundary": "不提供医疗、减肥、治疗建议"
+  },
+  "overall_status": "needs_review",
+  "generated_at": "2026-05-08 15:31:07",
+  "platforms": {
+    "wechat": {
+      "platform": "wechat",
+      "status": "ready",
+      "eigs": 2,
+      "hits": {
+        "hard_ban": [],
+        "action_ban": [],
+        "absolute_ban": []
+      },
+      "notes": [],
+      "publish_mode": "official_draft_api_available"
+    },
+    "douyin": {
+      "platform": "douyin",
+      "status": "ready",
+      "eigs": 2,
+      "hits": {
+        "hard_ban": [],
+        "action_ban": [],
+        "absolute_ban": []
+      },
+      "notes": [],
+      "publish_mode": "official_video_api_available_after_scope_approval"
+    },
+    "xiaohongshu": {
+      "platform": "xiaohongshu",
+      "status": "needs_review",
+      "eigs": 2,
+      "hits": {
+        "hard_ban": [],
+        "action_ban": [],
+        "absolute_ban": []
+      },
+      "notes": [
+        "未确认公开通用笔记发布 API；默认只生成待发布包，避免用非官方自动化触发风控。"
+      ],
+      "publish_mode": "manual_publish_package_only"
+    },
+    "zhihu": {
+      "platform": "zhihu",
+      "status": "needs_review",
+      "eigs": 2,
+      "hits": {
+        "hard_ban": [],
+        "action_ban": [],
+        "absolute_ban": []
+      },
+      "notes": [
+        "知乎协议限制未经许可的自动化工具；默认只生成待发布包，避免自动登录或模拟发布。"
+      ],
+      "publish_mode": "manual_publish_package_only"
+    }
+  },
+  "voice": {
+    "wechat.md": {
+      "status": "ready",
+      "first_person_count": 51,
+      "third_person_hits": [],
+      "ai_taste_hits": [],
+      "rant_slang_hits": [
+        "NPD",
+        "怨妇圣体"
+      ],
+      "notes": []
+    },
+    "douyin.md": {
+      "status": "ready",
+      "first_person_count": 24,
+      "third_person_hits": [],
+      "ai_taste_hits": [],
+      "rant_slang_hits": [
+        "怨妇圣体"
+      ],
+      "notes": []
+    },
+    "xiaohongshu.md": {
+      "status": "ready",
+      "first_person_count": 24,
+      "third_person_hits": [],
+      "ai_taste_hits": [],
+      "rant_slang_hits": [
+        "背锅",
+        "怨妇圣体",
+        "真服了"
+      ],
+      "notes": []
+    },
+    "zhihu.md": {
+      "status": "ready",
+      "first_person_count": 23,
+      "third_person_hits": [],
+      "ai_taste_hits": [],
+      "rant_slang_hits": [
+        "怨妇圣体"
+      ],
+      "notes": []
+    }
+  },
+  "generator": "template"
+}

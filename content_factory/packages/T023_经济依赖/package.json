@@ -1,0 +1,25 @@
+{
+  "topic_id": "T023",
+  "title": "我买件衣服，还得像报销一样解释",
+  "pillar": "经济依赖",
+  "module": "认知拆解",
+  "eigs": 2,
+  "overall_status": "needs_review",
+  "generator": "template",
+  "platform_modes": {
+    "wechat": "official_draft_api_available",
+    "douyin": "official_video_api_available_after_scope_approval",
+    "xiaohongshu": "manual_publish_package_only",
+    "zhihu": "manual_publish_package_only"
+  },
+  "files": [
+    "cover_prompt.txt",
+    "douyin.md",
+    "mother.md",
+    "wechat.md",
+    "xiaohongshu.md",
+    "zhihu.md",
+    "risk_report.json",
+    "package.json"
+  ]
+}

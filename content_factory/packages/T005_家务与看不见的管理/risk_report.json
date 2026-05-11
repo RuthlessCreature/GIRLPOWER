@@ -1,0 +1,117 @@
+{
+  "topic": {
+    "id": "T005",
+    "pillar": "家务与看不见的管理",
+    "scene": "洗洁精用完、垃圾袋见底、冰箱空了，只有她会自动记得",
+    "trigger": "不是做一件家务，是长期替全家预判生活",
+    "structure": "家庭项目管理被伪装成女性顺手做的小事",
+    "reader_shift": "给隐形管理劳动命名",
+    "emotion": "疲惫",
+    "eigs": 2,
+    "module": "认知拆解",
+    "boundary": "不把具体伴侣塑造成唯一坏人"
+  },
+  "overall_status": "needs_review",
+  "generated_at": "2026-05-08 15:31:07",
+  "platforms": {
+    "wechat": {
+      "platform": "wechat",
+      "status": "ready",
+      "eigs": 2,
+      "hits": {
+        "hard_ban": [],
+        "action_ban": [],
+        "absolute_ban": []
+      },
+      "notes": [],
+      "publish_mode": "official_draft_api_available"
+    },
+    "douyin": {
+      "platform": "douyin",
+      "status": "ready",
+      "eigs": 2,
+      "hits": {
+        "hard_ban": [],
+        "action_ban": [],
+        "absolute_ban": []
+      },
+      "notes": [],
+      "publish_mode": "official_video_api_available_after_scope_approval"
+    },
+    "xiaohongshu": {
+      "platform": "xiaohongshu",
+      "status": "needs_review",
+      "eigs": 2,
+      "hits": {
+        "hard_ban": [],
+        "action_ban": [],
+        "absolute_ban": []
+      },
+      "notes": [
+        "未确认公开通用笔记发布 API；默认只生成待发布包，避免用非官方自动化触发风控。"
+      ],
+      "publish_mode": "manual_publish_package_only"
+    },
+    "zhihu": {
+      "platform": "zhihu",
+      "status": "needs_review",
+      "eigs": 2,
+      "hits": {
+        "hard_ban": [],
+        "action_ban": [],
+        "absolute_ban": []
+      },
+      "notes": [
+        "知乎协议限制未经许可的自动化工具；默认只生成待发布包，避免自动登录或模拟发布。"
+      ],
+      "publish_mode": "manual_publish_package_only"
+    }
+  },
+  "voice": {
+    "wechat.md": {
+      "status": "ready",
+      "first_person_count": 50,
+      "third_person_hits": [],
+      "ai_taste_hits": [],
+      "rant_slang_hits": [
+        "NPD",
+        "背锅",
+        "怨妇圣体"
+      ],
+      "notes": []
+    },
+    "douyin.md": {
+      "status": "ready",
+      "first_person_count": 22,
+      "third_person_hits": [],
+      "ai_taste_hits": [],
+      "rant_slang_hits": [
+        "背锅",
+        "怨妇圣体"
+      ],
+      "notes": []
+    },
+    "xiaohongshu.md": {
+      "status": "ready",
+      "first_person_count": 23,
+      "third_person_hits": [],
+      "ai_taste_hits": [],
+      "rant_slang_hits": [
+        "背锅",
+        "真服了"
+      ],
+      "notes": []
+    },
+    "zhihu.md": {
+      "status": "ready",
+      "first_person_count": 21,
+      "third_person_hits": [],
+      "ai_taste_hits": [],
+      "rant_slang_hits": [
+        "背锅"
+      ],
+      "notes": []
+    }
+  },
+  "generator": "template"
+}

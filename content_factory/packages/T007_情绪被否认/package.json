@@ -1,0 +1,25 @@
+{
+  "topic_id": "T007",
+  "title": "我一开口就成怨妇圣体，真会甩锅",
+  "pillar": "情绪被否认",
+  "module": "情绪共鸣",
+  "eigs": 3,
+  "overall_status": "needs_review",
+  "generator": "template",
+  "platform_modes": {
+    "wechat": "official_draft_api_available",
+    "douyin": "official_video_api_available_after_scope_approval",
+    "xiaohongshu": "manual_publish_package_only",
+    "zhihu": "manual_publish_package_only"
+  },
+  "files": [
+    "cover_prompt.txt",
+    "douyin.md",
+    "mother.md",
+    "wechat.md",
+    "xiaohongshu.md",
+    "zhihu.md",
+    "risk_report.json",
+    "package.json"
+  ]
+}

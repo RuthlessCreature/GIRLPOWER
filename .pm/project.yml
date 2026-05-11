@@ -1,0 +1,19 @@
+project:
+  name: GIRLPOWER Content Factory
+  type: automated-content-pipeline
+  owner: nicole
+  status: active
+  current_phase: mvp
+  primary_goal: Generate risk-gated, first-person reader-submission style multi-platform content packages from high-value topic seeds.
+  core_outputs:
+    - /Users/nicole/Documents/GitHub/Obsidian/GIRLPOWER/00_HOME.md
+    - content_factory/content_os.md
+    - content_factory/topics_seed.jsonl
+    - content_factory/packages
+    - tools/build_obsidian_vault.py
+    - tools/content_factory.py
+  platform_strategy:
+    wechat: official draft API first, manual publish confirmation
+    douyin: script package now, official video API adapter after video asset workflow exists
+    xiaohongshu: manual publish package only until a confirmed official publishing API is available
+    zhihu: manual publish package only due automation restrictions

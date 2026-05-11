@@ -1,0 +1,124 @@
+{
+  "topic": {
+    "id": "T030",
+    "pillar": "私域承接",
+    "scene": "她在评论区写下自己的故事，又很快删掉",
+    "trigger": "她需要被看见，也害怕被认出来",
+    "structure": "匿名表达和同类确认能降低羞耻，但需要边界管理",
+    "reader_shift": "理解私域不是煽动情绪，而是安全承接",
+    "emotion": "犹豫",
+    "eigs": 2,
+    "module": "边界与出路",
+    "boundary": "不承诺治疗效果、不替用户做决定"
+  },
+  "overall_status": "needs_review",
+  "generated_at": "2026-05-08 15:31:07",
+  "platforms": {
+    "wechat": {
+      "platform": "wechat",
+      "status": "ready",
+      "eigs": 2,
+      "hits": {
+        "hard_ban": [],
+        "action_ban": [],
+        "absolute_ban": []
+      },
+      "notes": [],
+      "publish_mode": "official_draft_api_available"
+    },
+    "douyin": {
+      "platform": "douyin",
+      "status": "ready",
+      "eigs": 2,
+      "hits": {
+        "hard_ban": [],
+        "action_ban": [],
+        "absolute_ban": []
+      },
+      "notes": [],
+      "publish_mode": "official_video_api_available_after_scope_approval"
+    },
+    "xiaohongshu": {
+      "platform": "xiaohongshu",
+      "status": "needs_review",
+      "eigs": 2,
+      "hits": {
+        "hard_ban": [],
+        "action_ban": [],
+        "absolute_ban": []
+      },
+      "notes": [
+        "未确认公开通用笔记发布 API；默认只生成待发布包，避免用非官方自动化触发风控。"
+      ],
+      "publish_mode": "manual_publish_package_only"
+    },
+    "zhihu": {
+      "platform": "zhihu",
+      "status": "needs_review",
+      "eigs": 2,
+      "hits": {
+        "hard_ban": [],
+        "action_ban": [],
+        "absolute_ban": []
+      },
+      "notes": [
+        "知乎协议限制未经许可的自动化工具；默认只生成待发布包，避免自动登录或模拟发布。"
+      ],
+      "publish_mode": "manual_publish_package_only"
+    }
+  },
+  "voice": {
+    "wechat.md": {
+      "status": "ready",
+      "first_person_count": 52,
+      "third_person_hits": [],
+      "ai_taste_hits": [
+        "被看见"
+      ],
+      "rant_slang_hits": [
+        "NPD",
+        "怨妇圣体"
+      ],
+      "notes": []
+    },
+    "douyin.md": {
+      "status": "ready",
+      "first_person_count": 25,
+      "third_person_hits": [],
+      "ai_taste_hits": [
+        "被看见"
+      ],
+      "rant_slang_hits": [
+        "怨妇圣体"
+      ],
+      "notes": []
+    },
+    "xiaohongshu.md": {
+      "status": "ready",
+      "first_person_count": 25,
+      "third_person_hits": [],
+      "ai_taste_hits": [
+        "被看见"
+      ],
+      "rant_slang_hits": [
+        "背锅",
+        "怨妇圣体",
+        "真服了"
+      ],
+      "notes": []
+    },
+    "zhihu.md": {
+      "status": "ready",
+      "first_person_count": 24,
+      "third_person_hits": [],
+      "ai_taste_hits": [
+        "被看见"
+      ],
+      "rant_slang_hits": [
+        "怨妇圣体"
+      ],
+      "notes": []
+    }
+  },
+  "generator": "template"
+}
